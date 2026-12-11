@@ -23,13 +23,15 @@ For each review:
 - Recheck every certification, study guide, and Applied Skills page.
 - Update the “checked” date in the root README.
 
-## Known 2026 transitions reflected here
+## Retired and scheduled transitions
 
-| Retired exam | Retirement | Current route |
+| Retired exam, credential, or assessment | Retirement | Transition or status |
 |---|---|---|
 | DP-100 | 1 June 2026 | AI-300, Machine Learning Operations Engineer Associate |
 | AI-102 | 30 June 2026 | AI-103, Azure AI Apps and Agents Developer Associate |
 | AI-900 | 30 June 2026 | AI-901, Azure AI Fundamentals |
 | AZ-204 | 31 July 2026 | AI-200, Azure AI Cloud Developer Associate |
+| Build a natural language processing solution with Azure AI Language (Applied Skills) | 30 June 2026 | Removed from the AI track |
+| AZ-400 / DevOps Engineer Expert | 1 February 2027 (scheduled) | Agentic DevOps Engineer Expert / AZ-401 is in beta |
 
 Use Microsoft's current credential pages as the source of truth if a transition note and Microsoft Learn disagree.
